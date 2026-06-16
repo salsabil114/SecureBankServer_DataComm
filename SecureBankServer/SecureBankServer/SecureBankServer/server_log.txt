@@ -1,0 +1,128 @@
+[2026-05-13 22:17:40] === SERVER STARTED ===
+[2026-05-13 22:17:40] TCP Server started on port 8000
+[2026-05-13 22:18:38] Client connected: 127.0.0.1:56111
+[2026-05-13 22:18:38] [127.0.0.1:56111] Login successful
+[2026-05-13 22:18:38] Client disconnected: 127.0.0.1:56111
+[2026-05-13 22:35:13] === SERVER STARTED ===
+[2026-05-13 22:35:13] TCP Server started on port 8000
+[2026-05-13 22:36:00] Client connected: 127.0.0.1:57419
+[2026-05-13 22:36:00] [127.0.0.1:57419] Login successful
+[2026-05-13 22:36:00] Client disconnected: 127.0.0.1:57419
+[2026-05-13 22:36:20] Client connected: 127.0.0.1:57420
+[2026-05-13 22:36:20] [127.0.0.1:57420] Failed login attempt
+[2026-05-13 22:36:20] Client disconnected: 127.0.0.1:57420
+[2026-05-13 22:36:45] === SERVER STARTED ===
+[2026-05-13 22:36:45] TCP Server started on port 8000
+[2026-05-13 22:36:55] Client connected: 127.0.0.1:60805
+[2026-05-13 22:36:55] [127.0.0.1:60805] Login successful
+[2026-05-13 22:36:55] Client disconnected: 127.0.0.1:60805
+[2026-05-13 22:36:56] Client connected: 127.0.0.1:60807
+[2026-05-13 22:36:56] [127.0.0.1:60807] Failed login attempt
+[2026-05-13 22:36:56] Client disconnected: 127.0.0.1:60807
+[2026-05-13 22:37:10] Client connected: 127.0.0.1:60809
+[2026-05-13 22:37:10] [127.0.0.1:60809] Failed login attempt
+[2026-05-13 22:37:10] Client disconnected: 127.0.0.1:60809
+[2026-05-13 22:37:14] Client connected: 127.0.0.1:60810
+[2026-05-13 22:37:14] [127.0.0.1:60810] Failed login attempt
+[2026-05-13 22:37:14] Client disconnected: 127.0.0.1:60810
+[2026-05-13 22:44:15] === SERVER STARTED ===
+[2026-05-13 22:44:15] TCP Server started on port 8000
+[2026-05-13 22:44:34] Client connected: 127.0.0.1:58188
+[2026-05-13 22:44:34] [127.0.0.1:58188] Login successful
+[2026-05-13 22:44:34] Client disconnected: 127.0.0.1:58188
+[2026-05-13 22:44:35] Client connected: 127.0.0.1:58189
+[2026-05-13 22:44:35] [127.0.0.1:58189] Login successful
+[2026-05-13 22:44:35] [127.0.0.1:58189] Selected: BANKING
+[2026-05-13 22:44:35] [127.0.0.1:58189] Banking started. Balance: $1000.00
+[2026-05-13 22:44:38] [127.0.0.1:58189] DEPOSIT: +$50.00 | Balance: $1050.00
+[2026-05-13 22:44:43] [127.0.0.1:58189] DEPOSIT: +$50.00 | Balance: $1100.00
+[2026-05-13 22:44:49] [127.0.0.1:58189] WITHDRAW: -$880.00 | Balance: $220.00
+[2026-05-13 22:44:53] [127.0.0.1:58189] DEPOSIT: +$56.00 | Balance: $276.00
+[2026-05-13 22:44:55] [127.0.0.1:58189] BALANCE CHECK: $276.00
+[2026-05-13 22:44:57] [127.0.0.1:58189] Banking ended. Final: $276.00
+[2026-05-13 22:44:57] Client disconnected: 127.0.0.1:58189
+[2026-05-13 22:44:59] Client connected: 127.0.0.1:58194
+[2026-05-13 22:44:59] [127.0.0.1:58194] Login successful
+[2026-05-13 22:44:59] [127.0.0.1:58194] Selected: CHAT
+[2026-05-13 22:44:59] [127.0.0.1:58194] Chat started
+[2026-05-13 22:45:13] [127.0.0.1:58194] CHAT: "BANKING" → "I'm not sure. Type 'help' for available topics."
+[2026-05-13 22:46:19] [127.0.0.1:58194] CHAT: "CHAT" → "I'm not sure. Type 'help' for available topics."
+[2026-05-13 22:46:30] [127.0.0.1:58194] Chat ended
+[2026-05-13 22:46:30] Client disconnected: 127.0.0.1:58194
+[2026-05-13 22:47:53] === SERVER STARTED ===
+[2026-05-13 22:47:53] TCP Server started on port 8000
+[2026-05-13 22:48:04] Client connected: 127.0.0.1:53943
+[2026-05-13 22:48:04] [127.0.0.1:53943] Login successful
+[2026-05-13 22:48:04] Client disconnected: 127.0.0.1:53943
+[2026-05-13 22:48:05] Client connected: 127.0.0.1:53944
+[2026-05-13 22:48:05] [127.0.0.1:53944] Login successful
+[2026-05-13 22:48:05] [127.0.0.1:53944] Selected: BANKING
+[2026-05-13 22:48:05] [127.0.0.1:53944] Banking started. Balance: $1000.00
+[2026-05-13 22:48:20] [127.0.0.1:53944] DEPOSIT: +$555.00 | Balance: $1555.00
+[2026-05-13 22:48:24] [127.0.0.1:53944] DEPOSIT: +$120.00 | Balance: $1675.00
+[2026-05-13 22:48:29] [127.0.0.1:53944] WITHDRAW: -$1500.00 | Balance: $175.00
+[2026-05-13 22:48:30] [127.0.0.1:53944] BALANCE CHECK: $175.00
+[2026-05-13 22:48:32] [127.0.0.1:53944] Banking ended. Final: $175.00
+[2026-05-13 22:48:32] Client disconnected: 127.0.0.1:53944
+[2026-05-13 22:48:33] Client connected: 127.0.0.1:53950
+[2026-05-13 22:48:33] [127.0.0.1:53950] Login successful
+[2026-05-13 22:48:33] [127.0.0.1:53950] Selected: CHAT
+[2026-05-13 22:48:33] [127.0.0.1:53950] Chat started
+[2026-05-13 22:48:39] [127.0.0.1:53950] CHAT: "help" → "Available topics: hours, loan, contact, balance"
+[2026-05-13 22:48:44] [127.0.0.1:53950] CHAT: "hours" → "Our branches are open Monday to Friday, 9 AM to 5 PM."
+[2026-05-13 22:48:46] [127.0.0.1:53950] CHAT: "loan" → "SecureBank offers loans up to $50,000."
+[2026-05-13 22:48:56] [127.0.0.1:53950] CHAT: "BANKING" → "I'm not sure. Type 'help' for available topics."
+[2026-05-13 22:49:03] [127.0.0.1:53950] CHAT: "need money" → "I'm not sure. Type 'help' for available topics."
+[2026-05-13 22:49:09] [127.0.0.1:53950] CHAT: "contact" → "Contact us: 1-800-SECURE | support@securebank.com"
+[2026-05-13 22:49:13] [127.0.0.1:53950] CHAT: "balance" → "Use our Banking service to check your balance."
+[2026-05-13 22:49:17] [127.0.0.1:53950] Chat ended
+[2026-05-13 22:49:17] Client disconnected: 127.0.0.1:53950
+[2026-05-13 22:49:18] [UDP] Rates sent to 127.0.0.1:62981
+[2026-05-13 22:49:20] [UDP] Rates sent to 127.0.0.1:62982
+[2026-05-13 22:49:21] [UDP] Rates sent to 127.0.0.1:62983
+[2026-05-13 22:49:21] [UDP] Rates sent to 127.0.0.1:62984
+[2026-05-13 22:49:22] [UDP] Rates sent to 127.0.0.1:62985
+[2026-05-13 22:50:13] === SERVER STARTED ===
+[2026-05-13 22:50:13] TCP Server started on port 8000
+[2026-05-13 22:50:28] Client connected: 127.0.0.1:60495
+[2026-05-13 22:50:28] [127.0.0.1:60495] Login successful
+[2026-05-13 22:50:28] Client disconnected: 127.0.0.1:60495
+[2026-05-13 22:50:30] Client connected: 127.0.0.1:60496
+[2026-05-13 22:50:30] [127.0.0.1:60496] Login successful
+[2026-05-13 22:50:30] [127.0.0.1:60496] Selected: BANKING
+[2026-05-13 22:50:30] [127.0.0.1:60496] Banking started. Balance: $1000.00
+[2026-05-13 22:50:35] [127.0.0.1:60496] DEPOSIT: +$500.00 | Balance: $1500.00
+[2026-05-13 22:50:41] [127.0.0.1:60496] WITHDRAW: -$233.00 | Balance: $1267.00
+[2026-05-13 22:50:42] [127.0.0.1:60496] BALANCE CHECK: $1267.00
+[2026-05-13 22:51:01] [127.0.0.1:60496] Banking ended. Final: $1267.00
+[2026-05-13 22:51:01] Client disconnected: 127.0.0.1:60496
+[2026-05-13 22:51:02] [UDP] Rates sent to 127.0.0.1:50506
+[2026-05-13 22:51:04] [UDP] Rates sent to 127.0.0.1:50507
+[2026-05-13 22:51:04] [UDP] Rates sent to 127.0.0.1:50508
+[2026-05-13 22:51:05] [UDP] Rates sent to 127.0.0.1:50509
+[2026-05-14 21:39:24] === SERVER STARTED ===
+[2026-05-14 21:39:24] TCP Server started on port 8000
+[2026-05-14 21:40:08] Client connected: 127.0.0.1:62039
+[2026-05-14 21:40:08] [127.0.0.1:62039] Login successful
+[2026-05-14 21:40:08] Client disconnected: 127.0.0.1:62039
+[2026-05-14 21:40:09] Client connected: 127.0.0.1:62040
+[2026-05-14 21:40:09] [127.0.0.1:62040] Login successful
+[2026-05-14 21:40:09] [127.0.0.1:62040] Selected: BANKING
+[2026-05-14 21:40:09] [127.0.0.1:62040] Banking started. Balance: $1000.00
+[2026-05-14 21:40:12] [127.0.0.1:62040] DEPOSIT: +$50.00 | Balance: $1050.00
+[2026-05-14 21:40:18] [127.0.0.1:62040] WITHDRAW: -$322.00 | Balance: $728.00
+[2026-05-14 21:40:19] [127.0.0.1:62040] BALANCE CHECK: $728.00
+[2026-05-14 21:40:20] [127.0.0.1:62040] Banking ended. Final: $728.00
+[2026-05-14 21:40:20] Client disconnected: 127.0.0.1:62040
+[2026-05-14 21:40:21] Client connected: 127.0.0.1:62041
+[2026-05-14 21:40:21] [127.0.0.1:62041] Login successful
+[2026-05-14 21:40:21] [127.0.0.1:62041] Selected: CHAT
+[2026-05-14 21:40:21] [127.0.0.1:62041] Chat started
+[2026-05-14 21:40:26] [127.0.0.1:62041] CHAT: "help" → "Available topics: hours, loan, contact, balance"
+[2026-05-14 21:40:28] [127.0.0.1:62041] Chat ended
+[2026-05-14 21:40:28] Client disconnected: 127.0.0.1:62041
+[2026-05-14 21:40:30] [UDP] Rates sent to 127.0.0.1:57358
+[2026-05-14 21:40:31] [UDP] Rates sent to 127.0.0.1:57359
+[2026-05-14 21:40:31] [UDP] Rates sent to 127.0.0.1:57360
+[2026-05-14 21:40:32] [UDP] Rates sent to 127.0.0.1:57361
+[2026-05-14 21:40:32] [UDP] Rates sent to 127.0.0.1:57362

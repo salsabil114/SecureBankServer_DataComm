@@ -1,0 +1,57 @@
+[2026-05-13 21:51:47] === SERVER STARTED ===
+[2026-05-13 21:51:47] TCP Server started on port 8000
+[2026-05-13 21:55:14] Client connected: 127.0.0.1:52575
+[2026-05-13 21:55:14] [127.0.0.1:52575] Selected: BANKING
+[2026-05-13 21:55:14] [127.0.0.1:52575] Banking started. Balance: $1000.00
+[2026-05-13 21:55:55] [127.0.0.1:52575] DEPOSIT: +$50.00 | Balance: $1050.00
+[2026-05-13 21:56:02] [127.0.0.1:52575] WITHDRAW: -$54.00 | Balance: $996.00
+[2026-05-13 21:56:05] [127.0.0.1:52575] BALANCE CHECK: $996.00
+[2026-05-13 21:56:11] [127.0.0.1:52575] Banking ended. Final: $996.00
+[2026-05-13 21:56:11] Client disconnected: 127.0.0.1:52575
+[2026-05-13 21:56:15] Client connected: 127.0.0.1:49458
+[2026-05-13 21:56:15] [127.0.0.1:49458] Selected: CHAT
+[2026-05-13 21:56:15] [127.0.0.1:49458] Chat started
+[2026-05-13 21:56:26] [127.0.0.1:49458] CHAT: "banking" → "I'm not sure. Type 'help' for available topics."
+[2026-05-13 21:56:35] [127.0.0.1:49458] CHAT: "BANKING" → "I'm not sure. Type 'help' for available topics."
+[2026-05-13 21:56:50] [127.0.0.1:49458] CHAT: "CHAT" → "I'm not sure. Type 'help' for available topics."
+[2026-05-13 21:56:55] [127.0.0.1:49458] CHAT: "help" → "Available topics: hours, loan, contact, balance"
+[2026-05-13 21:57:02] [127.0.0.1:49458] CHAT: "hours" → "Our branches are open Monday to Friday, 9 AM to 5 PM."
+[2026-05-13 21:57:06] [127.0.0.1:49458] CHAT: "loan" → "SecureBank offers loans up to $50,000."
+[2026-05-13 21:57:12] [127.0.0.1:49458] CHAT: "contact" → "Contact us: 1-800-SECURE | support@securebank.com"
+[2026-05-13 21:57:17] [127.0.0.1:49458] CHAT: "balance" → "Use our Banking service to check your balance."
+[2026-05-13 21:57:26] [127.0.0.1:49458] CHAT: "money" → "I'm not sure. Type 'help' for available topics."
+[2026-05-13 21:57:36] [127.0.0.1:49458] CHAT: "help" → "Available topics: hours, loan, contact, balance"
+[2026-05-13 21:57:43] [127.0.0.1:49458] CHAT: "xit" → "I'm not sure. Type 'help' for available topics."
+[2026-05-13 21:57:46] [127.0.0.1:49458] Chat ended
+[2026-05-13 21:57:46] Client disconnected: 127.0.0.1:49458
+[2026-05-13 21:57:52] [UDP] Rates sent to 127.0.0.1:61269
+[2026-05-13 21:57:55] [UDP] Rates sent to 127.0.0.1:61270
+[2026-05-13 21:57:56] [UDP] Rates sent to 127.0.0.1:61271
+[2026-05-13 21:57:56] [UDP] Rates sent to 127.0.0.1:61272
+[2026-05-13 21:57:57] [UDP] Rates sent to 127.0.0.1:61273
+[2026-05-13 21:57:58] [UDP] Rates sent to 127.0.0.1:61274
+[2026-05-13 21:58:03] [UDP] Rates sent to 127.0.0.1:61275
+[2026-05-13 21:58:04] [UDP] Rates sent to 127.0.0.1:61276
+[2026-05-13 21:58:04] [UDP] Rates sent to 127.0.0.1:61277
+[2026-05-13 21:58:05] [UDP] Rates sent to 127.0.0.1:61278
+[2026-05-13 21:58:05] [UDP] Rates sent to 127.0.0.1:61279
+[2026-05-13 21:58:05] [UDP] Rates sent to 127.0.0.1:61280
+[2026-05-13 21:58:06] [UDP] Rates sent to 127.0.0.1:61281
+[2026-05-13 21:58:06] [UDP] Rates sent to 127.0.0.1:61282
+[2026-05-13 21:58:07] [UDP] Rates sent to 127.0.0.1:61283
+[2026-05-13 21:58:07] [UDP] Rates sent to 127.0.0.1:61284
+[2026-05-13 21:58:07] [UDP] Rates sent to 127.0.0.1:61285
+[2026-05-13 21:58:10] [UDP] Rates sent to 127.0.0.1:61286
+[2026-05-13 21:58:10] [UDP] Rates sent to 127.0.0.1:61287
+[2026-05-13 21:58:11] [UDP] Rates sent to 127.0.0.1:61288
+[2026-05-13 21:58:12] [UDP] Rates sent to 127.0.0.1:61289
+[2026-05-13 21:58:13] [UDP] Rates sent to 127.0.0.1:61290
+[2026-05-13 21:58:14] [UDP] Rates sent to 127.0.0.1:61291
+[2026-05-13 21:58:14] [UDP] Rates sent to 127.0.0.1:61292
+[2026-05-13 21:58:19] [UDP] Rates sent to 127.0.0.1:61293
+[2026-05-13 21:58:20] [UDP] Rates sent to 127.0.0.1:61294
+[2026-05-13 21:58:22] [UDP] Rates sent to 127.0.0.1:61295
+[2026-05-13 21:58:23] [UDP] Rates sent to 127.0.0.1:61296
+[2026-05-13 21:58:23] [UDP] Rates sent to 127.0.0.1:61297
+[2026-05-13 21:58:24] [UDP] Rates sent to 127.0.0.1:61298
+[2026-05-13 21:58:24] [UDP] Rates sent to 127.0.0.1:61299
